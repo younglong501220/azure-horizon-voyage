@@ -191,7 +191,7 @@ export const NauticalWorldMap: React.FC<NauticalWorldMapProps> = ({
         <span className="flex items-center gap-1">
           <span className="w-2 h-2 rounded-full bg-cyan-400 inline-block" /> 目標港口
         </span>
-        <span className="hidden sm:inline">大航海時代・蔚藍海圖 (Anno Domini 1522)</span>
+        <span className="hidden sm:inline">蔚藍航路・海圖 (Anno Domini 1522)</span>
       </div>
     </div>
   );

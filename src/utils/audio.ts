@@ -1,5 +1,5 @@
 /**
- * Web Audio API synthesizer for Uncharted Waters: Azure Horizon
+ * Web Audio API synthesizer for Azure Horizon
  * Zero external audio assets needed - completely hermetic and instant!
  */
 

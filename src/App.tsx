@@ -84,7 +84,7 @@ export default function App() {
     {
       id: 'init-1',
       time: '1522-05-20 08:00',
-      text: '⚓ 歡迎來到《大航海時代：蔚藍航路》！你身處葡萄牙里斯本港，揚帆啟航探索未知海域吧！',
+      text: '⚓ 歡迎來到《蔚藍航路》！你身處葡萄牙里斯本港，揚帆啟航探索未知海域吧！',
       type: 'gold'
     }
   ]);
@@ -813,7 +813,7 @@ export default function App() {
                 <div className="flex flex-col h-full space-y-3">
                   <div className="flex items-center justify-between">
                     <h3 className="font-bold font-cinzel text-amber-200 text-sm">
-                      大航海時代・十六世紀全球航路全圖 (World Chart)
+                      蔚藍航路・十六世紀全球航路全圖 (World Chart)
                     </h3>
                     <span className="text-xs text-slate-400 font-mono">
                       點選各港口可於右側檢視各商港特產與里程

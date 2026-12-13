@@ -13,6 +13,7 @@ import {
   AlertTriangle
 } from 'lucide-react';
 import { sound } from '../utils/audio';
+import navalBattleImg from '../assets/images/naval_battle_scene_1790570668852.webp';
 
 interface CombatViewProps {
   player: PlayerState;
@@ -56,7 +57,7 @@ export const CombatView: React.FC<CombatViewProps> = ({
       {/* Dramatic Battle Scene Banner */}
       <div className="relative h-32 md:h-44 w-full overflow-hidden border-b-2 border-red-950">
         <img
-          src="/src/assets/images/naval_battle_scene_1790570668852.jpg"
+          src={navalBattleImg}
           alt="海戰場面"
           referrerPolicy="no-referrer"
           className="w-full h-full object-cover object-center filter brightness-90 contrast-110"

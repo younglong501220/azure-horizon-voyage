@@ -11,6 +11,7 @@ import {
   MessageSquare
 } from 'lucide-react';
 import { sound } from '../utils/audio';
+import tavernSailorsImg from '../assets/images/tavern_sailors_1790570680654.webp';
 
 interface TavernViewProps {
   player: PlayerState;
@@ -110,7 +111,7 @@ export const TavernView: React.FC<TavernViewProps> = ({
       {/* Tavern Atmosphere Banner */}
       <div className="relative rounded-lg overflow-hidden border border-[#c5a059]/40 h-28 md:h-36 shadow-lg">
         <img
-          src="/src/assets/images/tavern_sailors_1790570680654.jpg"
+          src={tavernSailorsImg}
           alt="水手酒館"
           referrerPolicy="no-referrer"
           className="w-full h-full object-cover object-center filter brightness-80"
